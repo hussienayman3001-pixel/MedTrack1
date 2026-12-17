@@ -1,0 +1,981 @@
+[
+  {
+    "code": "301",
+    "name": "Nervous System / Special Senses",
+    "source_file": "301 NSD list.pdf",
+    "tracks": [
+      {
+        "name": "Pharmacology",
+        "items": [
+          [
+            "Narcotic Analgesic I",
+            "Dr. Ahmed Taha",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Antidepressant drugs",
+            "Dr. Mohamed Abdelghany",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Narcotic analgesic II",
+            "Dr. Ahmed Taha",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Antiparkinson drugs",
+            "Dr. Ahmed Taha",
+            "lecture",
+            2,
+            1
+          ],
+          [
+            "Antipsychotic drugs",
+            "Dr. Mohamed Abdelghany",
+            "lecture",
+            2,
+            1
+          ],
+          [
+            "Antiepileptic drugs I",
+            "Dr. Rehab",
+            "lecture",
+            2,
+            1
+          ],
+          [
+            "Local anesthetic",
+            "Dr. Mohamed Abdelghany",
+            "lecture",
+            3,
+            3
+          ],
+          [
+            "Antiepileptic drugs II",
+            "Dr. Rehab",
+            "lecture",
+            3,
+            3
+          ],
+          [
+            "Sedative and Hypnotics",
+            "Dr. Rehab",
+            "lecture",
+            3,
+            3
+          ],
+          [
+            "Practical 1",
+            "Dr. Mostafa Ez-Eldeen",
+            "practical",
+            3,
+            2
+          ],
+          [
+            "Practical 2",
+            "Dr. Mostafa Ez-Eldeen",
+            "practical",
+            3,
+            2
+          ],
+          [
+            "Practical 3",
+            "Dr. Mostafa Ez-Eldeen",
+            "practical",
+            3,
+            3
+          ],
+          [
+            "Practical 4",
+            "Dr. Mostafa Ez-Eldeen",
+            "practical",
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "Parasitology",
+        "items": [
+          [
+            "Neuroparasites 1",
+            "Dr. Shaymaa",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Neuroparasites 2",
+            "Dr. Heba Salah",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Neuroparasites 3",
+            "Dr. Haba Salah",
+            "lecture",
+            2,
+            2
+          ],
+          [
+            "Parasitology Practical",
+            "Dr. Gehad",
+            "practical",
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "Pathology",
+        "items": [
+          [
+            "Neural injury",
+            "Dr Kariman",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Infection",
+            "Dr Nahed",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Vascular",
+            "Dr. Enas",
+            "lecture",
+            2,
+            2
+          ],
+          [
+            "Tumors",
+            "Dr. Kariman",
+            "lecture",
+            2,
+            2
+          ],
+          [
+            "Pathology Practical 1: CBL",
+            "Dr. Enas",
+            "cbl",
+            3,
+            3
+          ],
+          [
+            "Pathology practical 2: LAB",
+            "Dr. Nahed",
+            "practical",
+            3,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "Microbiology",
+        "items": [
+          [
+            "Clostridium",
+            "—",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Neisseria",
+            "—",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Polio",
+            "—",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Rabies",
+            "—",
+            "lecture",
+            2,
+            2
+          ],
+          [
+            "Slow viruses",
+            "—",
+            "lecture",
+            2,
+            3
+          ],
+          [
+            "Micro 6",
+            "—",
+            "lecture",
+            3,
+            3
+          ],
+          [
+            "Microbiology lab 1:",
+            "—",
+            "practical",
+            3,
+            1
+          ],
+          [
+            "Micro lab 2",
+            "—",
+            "practical",
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "source_note": "Source summary on page 2: 22 lectures and 9 practicals. The rows are transcribed from pages 1–2. Note: CBL is categorized separately in the app although the source summary groups it with the practical count."
+  },
+  {
+    "code": "302",
+    "name": "Endocrine Disorders",
+    "source_file": "END-302 list.pdf",
+    "tracks": [
+      {
+        "name": "Pharmacology",
+        "items": [
+          [
+            "Calcium Metabolism",
+            "Dr. Mohamed Abdelghany",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Corticosteroids",
+            "Dr. Mostafa",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "DM",
+            "Dr. Mohamed Abdelghany",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Antithyroid drugs",
+            "Dr. Ahmed Taha",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Oral hypoglycemic I",
+            "Dr. Rehab",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Oral hypoglycemic II",
+            "Dr. Rehab",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Pharmacology Practical",
+            "—",
+            "practical",
+            null,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "Pathology",
+        "items": [
+          [
+            "Pituitary gland",
+            "Dr. Enas",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Pathology 2",
+            "Dr Nahed",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Thyroid gland",
+            "Dr Kariman",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Patho 4",
+            "Dr. Kariman",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Pathology Practical",
+            "Dr Nahed",
+            "practical",
+            null,
+            2
+          ],
+          [
+            "CBL",
+            "Dr Kariman",
+            "cbl",
+            null,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "Microbiology",
+        "items": [
+          [
+            "HIV",
+            "—",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Borrelia/ Leptospira",
+            "—",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Rickettsia",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Arbo viruses",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Herpes",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "H. Influenza",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Microbiology Practical",
+            "—",
+            "practical",
+            null,
+            2
+          ]
+        ]
+      }
+    ],
+    "source_note": "Header on page 1 states 16 lectures, 3 practicals, 1 other activity, 20 total sessions. Page 2 contains the Microbiology track."
+  },
+  {
+    "code": "303",
+    "name": "Genito-Urinary Disorders",
+    "source_file": "GUD-303 list (1).pdf",
+    "tracks": [
+      {
+        "name": "Pharmacology",
+        "items": [
+          [
+            "Loop diuretics",
+            "Dr. Ahmed Taha",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Sex hormones and contraceptive drugs",
+            "Dr. M. Abdel-Ghany",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "K+ sparing diuretics",
+            "Dr. Mostafa",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Thiazide diuretics",
+            "Dr. Ahmed Taha",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "CAI and osmotic diuretics",
+            "Dr. Mostafa",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Gout",
+            "Dr. Rehab",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Pharmacology Practical 1",
+            "—",
+            "practical",
+            null,
+            2
+          ],
+          [
+            "Pharmacology Practical 2",
+            "—",
+            "practical",
+            null,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "Pathology",
+        "items": [
+          [
+            "Renal I",
+            "Dr. Kariman",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Female GS I",
+            "Dr. Nahed",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Urinary bladder",
+            "Dr. Sara",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Male GS",
+            "Dr. Sara",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Renal II",
+            "Dr. Kariman",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Renal III",
+            "Dr. Kariman",
+            "lecture",
+            null,
+            3
+          ],
+          [
+            "Female GS II (+ Pre-lab)",
+            "Dr. Enas",
+            "lecture",
+            null,
+            3
+          ],
+          [
+            "Female GS III",
+            "Dr. Enas",
+            "lecture",
+            null,
+            3
+          ],
+          [
+            "Virtual Lab 1 (Female GS, Renal)",
+            "Dr. Nahed",
+            "practical",
+            null,
+            3
+          ],
+          [
+            "Virtual Lab 2 (Male GS, Urinary Bladder)",
+            "Dr. Sara",
+            "practical",
+            null,
+            3
+          ],
+          [
+            "Case Based Learning",
+            "Dr. Sara",
+            "cbl",
+            null,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "Microbiology",
+        "items": [
+          [
+            "Enterobacteriaceae (E.coli, Klebsiella, Proteus)",
+            "—",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Yersinia, Pseudomonas, Acinetobacter",
+            "—",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Neisseria gonorrhoeae, Candida & Enterococci",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Chlamydia, Mycoplasma and Ureaplasma",
+            "—",
+            "lecture",
+            null,
+            2
+          ],
+          [
+            "Spirochaetes (Treponema)",
+            "—",
+            "lecture",
+            null,
+            3
+          ],
+          [
+            "Enterobacteriaceae",
+            "—",
+            "practical",
+            null,
+            1
+          ],
+          [
+            "Yersinia, Pseudomonas, Acinetobacter",
+            "—",
+            "practical",
+            null,
+            2
+          ],
+          [
+            "Spirochaetes, Candida & Urine sampling",
+            "—",
+            "practical",
+            null,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "Parasitology",
+        "items": [
+          [
+            "Trichomonas vaginalis",
+            "Dr. Shaymaa",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Schistosomes haematobium",
+            "Dr. Heba Salah",
+            "lecture",
+            null,
+            1
+          ],
+          [
+            "Other urogenital parasites",
+            "Dr. Heba Salah",
+            "lecture",
+            null,
+            3
+          ],
+          [
+            "Parasitology Practical",
+            "Dr. Gehad",
+            "practical",
+            null,
+            2
+          ]
+        ]
+      }
+    ],
+    "source_note": "Page 1 header states 22 lectures, 9 practical labs, 1 CBL, 32 total sessions. Page 2 contains Microbiology and Parasitology. Count discrepancy preserved: the PDF summary says 9 practical labs, while the individually listed practical rows total 8; no missing session has been invented."
+  },
+  {
+    "code": "304",
+    "name": "Community and Family Medicine",
+    "source_file": "CFM-304 List -1.pdf",
+    "tracks": [
+      {
+        "name": "Family Medicine",
+        "items": [
+          [
+            "Introduction to Family Practice and Role of the Family Physician",
+            "Dr. Heba",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Family Life Cycle and Family Genogram",
+            "Dr. Heba",
+            "lecture",
+            2,
+            1
+          ],
+          [
+            "Concepts of Family Medicine and the Doctor-Patient Relationship",
+            "Dr. Shimaa",
+            "lecture",
+            3,
+            1
+          ],
+          [
+            "Evidence-Based Medicine",
+            "Dr. Shimaa",
+            "lecture",
+            4,
+            1
+          ],
+          [
+            "Health and Illness Behavior",
+            "Dr. Radwa",
+            "lecture",
+            5,
+            1
+          ],
+          [
+            "Interviewing Techniques and History Taking",
+            "Dr. Radwa",
+            "lecture",
+            6,
+            1
+          ],
+          [
+            "Alternative Medicine and the Holistic Model",
+            "Dr. Heba",
+            "lecture",
+            7,
+            2
+          ],
+          [
+            "Consultation and Communication Skills",
+            "Dr. Heba",
+            "lecture",
+            8,
+            2
+          ],
+          [
+            "Health Promotion and Disease Prevention in Family Practice",
+            "Dr. Shimaa",
+            "lecture",
+            9,
+            2
+          ],
+          [
+            "Vital Signs and Symptomatology",
+            "Dr. Shimaa",
+            "lecture",
+            10,
+            2
+          ],
+          [
+            "Family Health Records",
+            "Dr. Radwa",
+            "lecture",
+            11,
+            2
+          ],
+          [
+            "Access to Care and Patient Compliance",
+            "Dr. Heba",
+            "lecture",
+            12,
+            3
+          ],
+          [
+            "Referral and Ethics in Family Practice",
+            "Dr. Shimaa",
+            "lecture",
+            13,
+            3
+          ],
+          [
+            "Health Maintenance for All Age Groups",
+            "Dr. Radwa",
+            "lecture",
+            14,
+            3
+          ],
+          [
+            "Coordination of Care",
+            "Dr. Radwa",
+            "lecture",
+            15,
+            3
+          ],
+          [
+            "Revision Session (Family Medicine)",
+            "Dr. Heba",
+            "lecture",
+            16,
+            3
+          ],
+          [
+            "Applied Nutrition in Family Practice I",
+            "Dr. Shimaa",
+            "lecture",
+            17,
+            4
+          ],
+          [
+            "Applied Nutrition in Family Practice II",
+            "Dr. Shimaa",
+            "lecture",
+            18,
+            4
+          ],
+          [
+            "Breaking Bad News, ICE, and Smoking Cessation",
+            "Dr. Radwa",
+            "practical",
+            1,
+            4
+          ],
+          [
+            "Common Problems and Chronic Disease (CBL)",
+            "Dr. Radwa",
+            "cbl",
+            2,
+            4
+          ],
+          [
+            "History Taking and Interviewing",
+            "Dr. Heba",
+            "practical",
+            3,
+            4
+          ],
+          [
+            "Family Genogram and Health Record",
+            "Dr. Heba",
+            "practical",
+            4,
+            5
+          ],
+          [
+            "Vital Signs, Mental and Nutritional State",
+            "Dr. Shimaa",
+            "practical",
+            5,
+            5
+          ],
+          [
+            "Case Presentation, Referral, and Health Education",
+            "Dr. Radwa",
+            "practical",
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "Community Medicine",
+        "items": [
+          [
+            "Health, Disease and Determinants of Health",
+            "Dr. Hoda",
+            "lecture",
+            1,
+            1
+          ],
+          [
+            "Communicable Disease Epidemiology",
+            "Dr. Tahseen",
+            "lecture",
+            2,
+            1
+          ],
+          [
+            "Prevention, Infection Control and Immunization",
+            "Dr. Tahseen",
+            "lecture",
+            3,
+            1
+          ],
+          [
+            "Measurement of Health",
+            "Dr. Hoda",
+            "lecture",
+            4,
+            1
+          ],
+          [
+            "Communicable Disease: Air-Borne Diseases",
+            "Dr. Tahseen",
+            "lecture",
+            5,
+            2
+          ],
+          [
+            "Communicable Disease: Food and Water-Borne Diseases",
+            "Dr. Tahseen",
+            "lecture",
+            6,
+            2
+          ],
+          [
+            "Demographic and Population Indicators",
+            "Dr. Hoda",
+            "lecture",
+            7,
+            3
+          ],
+          [
+            "Communicable Disease: Contact Diseases",
+            "Dr. Tahseen",
+            "lecture",
+            8,
+            3
+          ],
+          [
+            "Descriptive Epidemiology and Study Designs",
+            "Dr. Hoda",
+            "lecture",
+            9,
+            3
+          ],
+          [
+            "Screening and Screening Test Performance",
+            "Dr. Hoda",
+            "lecture",
+            10,
+            4
+          ],
+          [
+            "Communicable Disease: Arthropod-Borne Diseases",
+            "Dr. Tahseen",
+            "lecture",
+            11,
+            4
+          ],
+          [
+            "Communicable Disease: Zoonotic Diseases",
+            "Dr. Tahseen",
+            "lecture",
+            12,
+            4
+          ],
+          [
+            "Environmental Health",
+            "Dr. Hoda",
+            "lecture",
+            13,
+            5
+          ],
+          [
+            "Non-Communicable Disease and Injury",
+            "Dr. Hoda",
+            "lecture",
+            14,
+            5
+          ],
+          [
+            "Communicable Disease: Parasitic Infections",
+            "Dr. Tahseen",
+            "lecture",
+            15,
+            5
+          ],
+          [
+            "Community Medicine Practical 1",
+            "Dr. Ola",
+            "practical",
+            1,
+            1
+          ],
+          [
+            "Community Medicine Practical 2",
+            "Dr. Ola",
+            "practical",
+            2,
+            2
+          ],
+          [
+            "Community Medicine Practical 3",
+            "Dr. Ola",
+            "practical",
+            3,
+            3
+          ],
+          [
+            "Community Medicine Practical 4",
+            "Dr. Ola",
+            "practical",
+            4,
+            4
+          ],
+          [
+            "Community Medicine Practical 5",
+            "Dr. Ola",
+            "practical",
+            5,
+            5
+          ]
+        ]
+      }
+    ],
+    "source_note": "Pages 1–2. Family Medicine: 18 lectures and 6 practicals. Community Medicine: 15 lectures and 5 practicals."
+  }
+]

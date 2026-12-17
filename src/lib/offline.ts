@@ -1,0 +1,6 @@
+import Dexie, { type Table } from 'dexie';
+export type QueueItem = { id?: number; table: string; operation: 'upsert'|'delete'; payload: Record<string, unknown>; createdAt: string };
+class MedTrackDB extends Dexie { queue!: Table<QueueItem, number>; cache!: Table<{key:string; value:unknown}, string>; constructor(){ super('MedTrackDB'); this.version(1).stores({queue:'++id, table, createdAt',cache:'key'}); } }
+export const localDB = new MedTrackDB();
+export async function enqueue(table:string, operation:QueueItem['operation'], payload:Record<string,unknown>){ await localDB.queue.add({table,operation,payload,createdAt:new Date().toISOString()}); }
+export async function syncQueue(userId:string){ if(!navigator.onLine) return {sent:0,failed:0}; const {supabase}=await import('./supabase'); if(!supabase) return {sent:0,failed:0}; const items=await localDB.queue.orderBy('id').toArray(); let sent=0,failed=0; for(const item of items){ try { const body={...item.payload,user_id:userId}; const {error}=item.operation==='delete' ? await supabase.from(item.table).delete().match(body) : await supabase.from(item.table).upsert(body); if(error) throw error; await localDB.queue.delete(item.id!); sent++; } catch { failed++; } } return {sent,failed}; }

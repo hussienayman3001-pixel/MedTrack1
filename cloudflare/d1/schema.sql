@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS daily_user_metrics(user_id TEXT NOT NULL,metric_date TEXT NOT NULL,focus_seconds INTEGER NOT NULL DEFAULT 0,completed_sessions INTEGER NOT NULL DEFAULT 0,points INTEGER NOT NULL DEFAULT 0,updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(user_id,metric_date));
+CREATE TABLE IF NOT EXISTS sync_event_receipts(idempotency_key TEXT PRIMARY KEY,event_type TEXT NOT NULL,processed_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
